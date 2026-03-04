@@ -24,7 +24,6 @@ test('dropdown check', async ({ page }) => {
 
     //Verify that Current URL is landed on dropdown page
     await expect.soft(page).toHaveURL('https://letcode.in/dropdowns');
-
     //Verify that DropDown text is visible on page
     await expect.soft(page.getByRole('heading', {name:'Dropdown'})).toBeVisible();
 
