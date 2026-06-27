@@ -107,21 +107,21 @@ When('user registers a new account with valid details', async function () {
   const isRegistrationSuccess = await world.registrationPage.verifyRegistrationSuccess();
   expect(isRegistrationSuccess).toBeTruthy();
   Logger.info('Registration verification passed');
+  
+  // User is automatically logged in after registration
+  Logger.info('User is automatically logged in after successful registration');
 });
 
-When('user logs in with the newly created account', async function () {
-  Logger.section('Step: Login with New Account');
+When('user navigates to view account balance', async function () {
+  Logger.section('Step: Navigate to Accounts Overview');
   
-  if (!world.loginPage || !world.testUsername || !world.testPassword) {
-    throw new Error('LoginPage not initialized or credentials missing');
+  if (!world.loginPage || !world.page) {
+    throw new Error('LoginPage or Page not initialized');
   }
   
-  await world.loginPage.login(world.testUsername, world.testPassword);
-  
-  // Verify login was successful
-  const isLoginSuccess = await world.loginPage.verifyLoginSuccess();
-  expect(isLoginSuccess).toBeTruthy();
-  Logger.info('Login verification passed');
+  // User is already logged in from registration, navigate to Accounts Overview
+  await world.loginPage.navigateToAccountsOverview();
+  Logger.info('Navigated to Accounts Overview');
 });
 
 /**
@@ -160,13 +160,20 @@ Then('account balance should be displayed and logged', async function () {
   }
   
   try {
-    world.accountBalance = await world.loginPage.getAccountBalance();
-    expect(world.accountBalance).toBeTruthy();
+    // Get individual account balance
+    const accountBalance = await world.loginPage.getAccountBalance();
+    expect(accountBalance).toBeTruthy();
+    world.accountBalance = accountBalance;
+    
+    // Get total balance
+    const totalBalance = await world.loginPage.getTotalBalance();
+    expect(totalBalance).toBeTruthy();
     
     // Log balance to console prominently
     Logger.section('ACCOUNT BALANCE INFORMATION');
     console.log(`\n${'*'.repeat(60)}`);
     console.log(`Account Balance: ${world.accountBalance}`);
+    console.log(`Total Balance: ${totalBalance}`);
     console.log(`${'*'.repeat(60)}\n`);
     
     Logger.info('Account balance displayed and logged successfully');

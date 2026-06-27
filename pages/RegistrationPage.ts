@@ -1,6 +1,7 @@
 import { Page } from '@playwright/test';
 import BasePage from './BasePage';
 import Logger from '../utils/logger';
+import { URLS } from '../config/constants';
 
 /**
  * Registration Page Object Model
@@ -19,7 +20,7 @@ export class RegistrationPage extends BasePage {
   private readonly ssnInput = 'input[id="customer.ssn"]';
   private readonly usernameInput = 'input[id="customer.username"]';
   private readonly passwordInput = 'input[id="customer.password"]';
-  private readonly confirmPasswordInput = 'input[id="customer.repeatedPassword"]';
+  private readonly confirmPasswordInput = 'input[id="repeatedPassword"]';
   private readonly registerButton = 'input[value="Register"]';
   private readonly successMessage = 'text=Your account was created successfully';
   private readonly logoutLink = 'a:has-text("Logout")';
@@ -33,7 +34,7 @@ export class RegistrationPage extends BasePage {
    */
   async navigateToRegistration(): Promise<void> {
     Logger.info('Navigating to registration page');
-    await this.goto('/parabank/register.htm');
+    await this.goto(URLS.REGISTER_URL);
   }
 
   /**
@@ -130,7 +131,9 @@ export class RegistrationPage extends BasePage {
   async clickRegisterButton(): Promise<void> {
     Logger.info('Clicking register button');
     await this.click(this.registerButton);
-    await this.page.waitForNavigation();
+    // Wait for page to load after form submission
+    await this.page.waitForLoadState('networkidle');
+    await this.page.waitForTimeout(2000); // Additional wait for success message to appear
   }
 
   /**

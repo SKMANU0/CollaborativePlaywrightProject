@@ -1,6 +1,7 @@
 import { Page } from '@playwright/test';
 import BasePage from './BasePage';
 import Logger from '../utils/logger';
+import { URLS } from '../config/constants';
 
 /**
  * Login Page Object Model
@@ -12,10 +13,12 @@ export class LoginPage extends BasePage {
   private readonly usernameInput = 'input[name="username"]';
   private readonly passwordInput = 'input[name="password"]';
   private readonly loginButton = 'input[value="Log In"]';
-  private readonly logoutLink = 'a:has-text("Logout")';
+  private readonly logoutLink = 'a[href*="logout"]';
   private readonly welcomeMessage = 'div[class*="welcome"] h1, div:has-text("Welcome")';
-  private readonly accountsOverviewHeading = 'text=Accounts Overview';
-  private readonly availableBalanceAmount = 'td:has-text("Available Balance") + td';
+  private readonly accountsOverviewLink = 'a[href="overview.htm"]';
+  private readonly accountsOverviewHeading = 'h1:has-text("Accounts Overview")';
+  private readonly balanceInTable = '#accountTable tbody tr:first-child td:nth-child(2)';
+  private readonly totalBalanceInTable = '#accountTable tbody tr:last-child td:nth-child(2)';
 
   constructor(page: Page) {
     super(page);
@@ -26,7 +29,7 @@ export class LoginPage extends BasePage {
    */
   async navigateToLogin(): Promise<void> {
     Logger.info('Navigating to login page');
-    await this.goto('/parabank/index.htm');
+    await this.goto(URLS.LOGIN_URL);
   }
 
   /**
@@ -71,6 +74,15 @@ export class LoginPage extends BasePage {
   }
 
   /**
+   * Navigate to Accounts Overview page
+   */
+  async navigateToAccountsOverview(): Promise<void> {
+    Logger.info('Navigating to Accounts Overview');
+    await this.click(this.accountsOverviewLink);
+    await this.page.waitForLoadState('networkidle');
+  }
+
+  /**
    * Verify login success by checking if logout link is visible
    */
   async verifyLoginSuccess(): Promise<boolean> {
@@ -101,17 +113,33 @@ export class LoginPage extends BasePage {
   }
 
   /**
-   * Get account balance
+   * Get account balance from the Accounts Overview table
    */
   async getAccountBalance(): Promise<string> {
-    Logger.info('Retrieving account balance');
+    Logger.info('Retrieving account balance from table');
     try {
-      const balanceText = await this.getText(this.availableBalanceAmount);
+      const balanceText = await this.getText(this.balanceInTable);
       Logger.section('Account Balance Retrieved');
       Logger.info(`Account Balance: ${balanceText}`);
       return balanceText;
     } catch (error) {
       Logger.error('Failed to retrieve account balance', error as Error);
+      throw error;
+    }
+  }
+
+  /**
+   * Get total balance from the Accounts Overview table
+   */
+  async getTotalBalance(): Promise<string> {
+    Logger.info('Retrieving total balance from table');
+    try {
+      const totalText = await this.getText(this.totalBalanceInTable);
+      Logger.section('Total Balance Retrieved');
+      Logger.info(`Total Balance: ${totalText}`);
+      return totalText;
+    } catch (error) {
+      Logger.error('Failed to retrieve total balance', error as Error);
       throw error;
     }
   }

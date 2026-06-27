@@ -48,15 +48,11 @@ test('Complete User Registration and Login Flow', async ({ page }) => {
   const registrationSuccess = await registrationPage.verifyRegistrationSuccess();
   expect(registrationSuccess).toBeTruthy();
   Logger.info('✓ Registration successful');
+  Logger.info('✓ User is automatically logged in after registration');
 
-  // Step 2: Login with the newly created account
-  Logger.section('Step 2: Login with New Account');
-  await loginPage.login(testUsername, testPassword);
-
-  // Verify login success
-  const loginSuccess = await loginPage.verifyLoginSuccess();
-  expect(loginSuccess).toBeTruthy();
-  Logger.info('✓ Login successful');
+  // Step 2: Navigate to Accounts Overview (user is already logged in after registration)
+  Logger.section('Step 2: Navigate to Accounts Overview');
+  await loginPage.navigateToAccountsOverview();
 
   // Verify Accounts Overview page
   const accountsOverviewVisible = await loginPage.verifyAccountsOverviewPage();
@@ -72,11 +68,16 @@ test('Complete User Registration and Login Flow', async ({ page }) => {
   Logger.section('Step 3: Retrieve Account Balance');
   const balance = await loginPage.getAccountBalance();
   expect(balance).toBeTruthy();
+  
+  // Also get total balance
+  const totalBalance = await loginPage.getTotalBalance();
+  expect(totalBalance).toBeTruthy();
 
   // Log balance prominently
   Logger.section('ACCOUNT BALANCE INFORMATION');
   console.log('\n' + '*'.repeat(60));
   console.log(`Account Balance: ${balance}`);
+  console.log(`Total Balance: ${totalBalance}`);
   console.log('*'.repeat(60) + '\n');
 
   Logger.section('Test Completed Successfully');

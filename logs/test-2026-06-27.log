@@ -1,0 +1,601 @@
+============================================================
+[2026-06-27T08:17:52.744Z] Test: Registration Validation
+============================================================
+[2026-06-27T08:17:52.781Z] [INFO] Navigating to registration page
+[2026-06-27T08:17:52.825Z] [INFO] Navigating to: /parabank/register.htm
+============================================================
+[2026-06-27T08:17:52.863Z] Test: User Registration and Login
+============================================================
+[2026-06-27T08:17:52.915Z] [INFO] Generated unique username: test2548272915
+[2026-06-27T08:17:52.921Z] [INFO] Test Username: test2548272915
+[2026-06-27T08:17:52.926Z] [INFO] Test Password: y%asepfBpibm
+============================================================
+[2026-06-27T08:17:52.927Z] Step 1: Register New User
+============================================================
+============================================================
+[2026-06-27T08:17:52.929Z] Starting Registration Process
+============================================================
+[2026-06-27T08:17:52.930Z] [INFO] Navigating to registration page
+[2026-06-27T08:17:52.931Z] [INFO] Navigating to: /parabank/register.htm
+[2026-06-27T08:17:55.538Z] [INFO] ✓ Registration page loaded
+[2026-06-27T08:17:55.541Z] [INFO] Current URL: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:17:55.576Z] [INFO] ✓ URL contains 'register': https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:17:55.583Z] [INFO] Filling first name: Test
+[2026-06-27T08:17:55.585Z] [INFO] Filling input [input[id="customer.firstName"]] with text: Test
+[2026-06-27T08:17:55.891Z] [INFO] Filling last name: User
+[2026-06-27T08:17:55.893Z] [INFO] Filling input [input[id="customer.lastName"]] with text: User
+[2026-06-27T08:17:55.996Z] [INFO] Filling address: 123 Test Street
+[2026-06-27T08:17:55.997Z] [INFO] Filling input [input[id="customer.address.street"]] with text: 123 Test Street
+[2026-06-27T08:17:56.123Z] [INFO] Filling city: Test City
+[2026-06-27T08:17:56.125Z] [INFO] Filling input [input[id="customer.address.city"]] with text: Test City
+[2026-06-27T08:17:56.224Z] [INFO] Filling state: TC
+[2026-06-27T08:17:56.226Z] [INFO] Filling input [input[id="customer.address.state"]] with text: TC
+[2026-06-27T08:17:56.297Z] [INFO] Filling zip code: 12345
+[2026-06-27T08:17:56.300Z] [INFO] Filling input [input[id="customer.address.zipCode"]] with text: 12345
+[2026-06-27T08:17:56.356Z] [INFO] Filling phone number: 1234567890
+[2026-06-27T08:17:56.358Z] [INFO] Filling input [input[id="customer.phoneNumber"]] with text: 1234567890
+[2026-06-27T08:17:56.413Z] [INFO] Filling SSN: 123456789
+[2026-06-27T08:17:56.416Z] [INFO] Filling input [input[id="customer.ssn"]] with text: 123456789
+[2026-06-27T08:17:56.480Z] [INFO] Filling username: test2548272915
+[2026-06-27T08:17:56.482Z] [INFO] Filling input [input[id="customer.username"]] with text: test2548272915
+[2026-06-27T08:17:56.600Z] [INFO] Filling password
+[2026-06-27T08:17:56.604Z] [INFO] Filling input [input[id="customer.password"]] with text: y%asepfBpibm
+[2026-06-27T08:17:56.665Z] [INFO] Filling confirm password
+[2026-06-27T08:17:56.671Z] [INFO] Filling input [input[id="customer.repeatedPassword"]] with text: y%asepfBpibm
+============================================================
+[2026-06-27T08:25:36.771Z] Test: Registration Validation
+============================================================
+[2026-06-27T08:25:36.777Z] [INFO] Navigating to registration page
+[2026-06-27T08:25:36.779Z] [INFO] Navigating to: /parabank/register.htm
+============================================================
+[2026-06-27T08:25:37.071Z] Test: User Registration and Login
+============================================================
+[2026-06-27T08:25:37.077Z] [INFO] Generated unique username: test2548737077
+[2026-06-27T08:25:37.080Z] [INFO] Test Username: test2548737077
+[2026-06-27T08:25:37.109Z] [INFO] Test Password: hFlfm5AGt&vm
+============================================================
+[2026-06-27T08:25:37.122Z] Step 1: Register New User
+============================================================
+============================================================
+[2026-06-27T08:25:37.127Z] Starting Registration Process
+============================================================
+[2026-06-27T08:25:37.142Z] [INFO] Navigating to registration page
+[2026-06-27T08:25:37.155Z] [INFO] Navigating to: /parabank/register.htm
+[2026-06-27T08:25:39.295Z] [INFO] ✓ Registration page loaded
+[2026-06-27T08:25:39.296Z] [INFO] Current URL: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:25:39.313Z] [INFO] ✓ URL contains 'register': https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:25:39.671Z] [INFO] Filling first name: Test
+[2026-06-27T08:25:39.678Z] [INFO] Filling input [input[id="customer.firstName"]] with text: Test
+[2026-06-27T08:25:39.993Z] [INFO] Filling last name: User
+[2026-06-27T08:25:39.994Z] [INFO] Filling input [input[id="customer.lastName"]] with text: User
+[2026-06-27T08:25:40.097Z] [INFO] Filling address: 123 Test Street
+[2026-06-27T08:25:40.098Z] [INFO] Filling input [input[id="customer.address.street"]] with text: 123 Test Street
+[2026-06-27T08:25:40.181Z] [INFO] Filling city: Test City
+[2026-06-27T08:25:40.184Z] [INFO] Filling input [input[id="customer.address.city"]] with text: Test City
+[2026-06-27T08:25:40.262Z] [INFO] Filling state: TC
+[2026-06-27T08:25:40.263Z] [INFO] Filling input [input[id="customer.address.state"]] with text: TC
+[2026-06-27T08:25:40.327Z] [INFO] Filling zip code: 12345
+[2026-06-27T08:25:40.329Z] [INFO] Filling input [input[id="customer.address.zipCode"]] with text: 12345
+[2026-06-27T08:25:40.417Z] [INFO] Filling phone number: 1234567890
+[2026-06-27T08:25:40.419Z] [INFO] Filling input [input[id="customer.phoneNumber"]] with text: 1234567890
+[2026-06-27T08:25:40.478Z] [INFO] Filling SSN: 123456789
+[2026-06-27T08:25:40.481Z] [INFO] Filling input [input[id="customer.ssn"]] with text: 123456789
+[2026-06-27T08:25:40.582Z] [INFO] Filling username: test2548737077
+[2026-06-27T08:25:40.594Z] [INFO] Filling input [input[id="customer.username"]] with text: test2548737077
+[2026-06-27T08:25:40.653Z] [INFO] Filling password
+[2026-06-27T08:25:40.655Z] [INFO] Filling input [input[id="customer.password"]] with text: hFlfm5AGt&vm
+[2026-06-27T08:25:40.696Z] [INFO] Filling confirm password
+[2026-06-27T08:25:40.698Z] [INFO] Filling input [input[id="customer.repeatedPassword"]] with text: hFlfm5AGt&vm
+============================================================
+[2026-06-27T08:27:29.577Z] ParaBank Registration Page Inspection
+============================================================
+[2026-06-27T08:27:30.756Z] [INFO] Navigating to registration page
+[2026-06-27T08:27:34.679Z] [INFO] Waiting 3 seconds for page to fully load
+============================================================
+[2026-06-27T08:27:37.705Z] Inspecting All Input Fields
+============================================================
+============================================================
+[2026-06-27T08:27:38.278Z] Checking Confirm Password Field
+============================================================
+[2026-06-27T08:27:38.287Z] [WARN] Confirm password field NOT found with expected ID
+============================================================
+[2026-06-27T08:27:38.290Z] Trying Alternative Selectors
+============================================================
+============================================================
+[2026-06-27T08:27:38.301Z] All Input Fields Details
+============================================================
+[2026-06-27T08:27:39.473Z] [INFO] Browser closed
+============================================================
+[2026-06-27T08:28:14.340Z] ParaBank Login & Accounts Overview Page Inspection
+============================================================
+[2026-06-27T08:28:15.301Z] [INFO] Navigating to main page (login page)
+============================================================
+[2026-06-27T08:28:17.838Z] Login Page Elements
+============================================================
+[2026-06-27T08:28:17.905Z] [INFO] Attempting to login for inspection
+============================================================
+[2026-06-27T08:28:20.575Z] Checking for Account Balance Elements
+============================================================
+============================================================
+[2026-06-27T08:28:20.638Z] Searching for Balance Information
+============================================================
+[2026-06-27T08:28:22.002Z] [INFO] Browser closed
+============================================================
+[2026-06-27T08:28:49.664Z] Full Registration & Login Flow with Locator Verification
+============================================================
+============================================================
+[2026-06-27T08:28:51.137Z] Step 1: Navigate to Registration
+============================================================
+[2026-06-27T08:28:54.062Z] [INFO] Generated unique username: test2548934062
+[2026-06-27T08:28:54.064Z] [INFO] Generated credentials - Username: test2548934062, Password: K9E&#&jQEnw5
+============================================================
+[2026-06-27T08:28:54.067Z] Step 2: Fill Registration Form
+============================================================
+[2026-06-27T08:28:54.225Z] [INFO] ✓ First name filled
+[2026-06-27T08:28:54.294Z] [INFO] ✓ Last name filled
+[2026-06-27T08:28:54.326Z] [INFO] ✓ Address filled
+[2026-06-27T08:28:54.354Z] [INFO] ✓ City filled
+[2026-06-27T08:28:54.383Z] [INFO] ✓ State filled
+[2026-06-27T08:28:54.414Z] [INFO] ✓ Zip code filled
+[2026-06-27T08:28:54.443Z] [INFO] ✓ Phone filled
+[2026-06-27T08:28:54.476Z] [INFO] ✓ SSN filled
+[2026-06-27T08:28:54.506Z] [INFO] ✓ Username filled
+[2026-06-27T08:28:54.541Z] [INFO] ✓ Password filled
+[2026-06-27T08:28:54.572Z] [INFO] ✓ Confirm password filled (FIXED LOCATOR)
+============================================================
+[2026-06-27T08:28:54.577Z] Step 3: Click Register Button
+============================================================
+============================================================
+[2026-06-27T08:28:57.067Z] Step 4: Verify Registration Success
+============================================================
+[2026-06-27T08:28:57.117Z] [INFO] Success message found: 1 element(s)
+============================================================
+[2026-06-27T08:28:57.120Z] Step 5: Check for Logout Link
+============================================================
+[2026-06-27T08:28:57.133Z] [INFO] Logout link found: 0 element(s)
+============================================================
+[2026-06-27T08:28:57.137Z] Step 6: Locate Account Balance
+============================================================
+============================================================
+[2026-06-27T08:28:57.172Z] Step 7: All Table Content
+============================================================
+============================================================
+[2026-06-27T08:28:57.188Z] ✅ Test Completed Successfully
+============================================================
+[2026-06-27T08:28:57.190Z] [INFO] Keeping browser open for 5 seconds for inspection
+[2026-06-27T08:29:03.018Z] [INFO] Browser closed
+============================================================
+[2026-06-27T08:29:51.909Z] Finding Logout Link and Balance Display
+============================================================
+============================================================
+[2026-06-27T08:29:53.144Z] Registering New User
+============================================================
+[2026-06-27T08:29:56.186Z] [INFO] Generated unique username: testuser2548996186
+[2026-06-27T08:29:56.189Z] [INFO] Registering: testuser2548996186
+============================================================
+[2026-06-27T08:30:00.212Z] Page After Registration - Taking Screenshot
+============================================================
+[2026-06-27T08:30:00.445Z] [INFO] ✓ Screenshot saved to: screenshots/registration-success.png
+============================================================
+[2026-06-27T08:30:00.449Z] Inspecting Page Content
+============================================================
+[2026-06-27T08:30:00.471Z] [INFO] ✓ Page HTML saved to: page-after-registration.html
+============================================================
+[2026-06-27T08:30:00.474Z] Elements on Page
+============================================================
+[2026-06-27T08:30:00.495Z] [INFO] ✓ Found logout with selector: "a[href*="logout"]"
+[2026-06-27T08:30:00.512Z] [INFO] ✓ Found logout with selector: "text=/log out/i"
+[2026-06-27T08:30:00.522Z] [INFO] ✓ Found logout with selector: "a >> text=/Logout|Log Out|LOGOUT/i"
+============================================================
+[2026-06-27T08:30:00.807Z] Searching for Balance Information
+============================================================
+[2026-06-27T08:30:00.820Z] [INFO] Wait 10 seconds to view page in browser
+============================================================
+[2026-06-27T08:30:38.890Z] Full Flow: Register -> Login -> View Account Balance
+============================================================
+============================================================
+[2026-06-27T08:30:39.983Z] STEP 1: Register New User
+============================================================
+[2026-06-27T08:30:43.867Z] [INFO] Generated unique username: testuser2549043867
+[2026-06-27T08:30:43.871Z] [INFO] Registering: testuser2549043867
+[2026-06-27T08:30:44.452Z] [INFO] ✓ All fields filled
+[2026-06-27T08:30:46.923Z] [INFO] ✓ Registration completed
+============================================================
+[2026-06-27T08:30:46.926Z] STEP 2: Verify Login Status
+============================================================
+[2026-06-27T08:30:46.961Z] [INFO] Logout link visible: ✓ YES (Logged in)
+============================================================
+[2026-06-27T08:30:46.964Z] STEP 3: Click Accounts Overview
+============================================================
+[2026-06-27T08:30:48.560Z] [INFO] ✓ Clicked Accounts Overview
+============================================================
+[2026-06-27T08:30:48.565Z] STEP 4: Inspect Accounts Overview Page
+============================================================
+[2026-06-27T08:30:48.967Z] [INFO] ✓ Screenshot saved
+[2026-06-27T08:30:48.979Z] [INFO] ✓ "Balance" text found on page
+[2026-06-27T08:30:48.993Z] [INFO] Elements with balance info: 3
+============================================================
+[2026-06-27T08:30:48.995Z] Table Content:
+============================================================
+============================================================
+[2026-06-27T08:30:49.054Z] STEP 5: Search for Account Balance
+============================================================
+[2026-06-27T08:30:49.064Z] [INFO] Balance headers found: 0
+[2026-06-27T08:30:49.107Z] [INFO] ✓ Page HTML saved to: page-accounts-overview.html
+[2026-06-27T08:30:49.110Z] [INFO] Waiting 10 seconds for inspection...
+============================================================
+[2026-06-27T08:30:59.127Z] ✅ FULL FLOW COMPLETED SUCCESSFULLY
+============================================================
+============================================================
+[2026-06-27T08:32:24.066Z] Test Scenario Start
+============================================================
+============================================================
+[2026-06-27T08:32:26.069Z] Step: User Launches Application
+============================================================
+[2026-06-27T08:32:26.085Z] [INFO] Opening ParaBank application
+[2026-06-27T08:32:28.766Z] [INFO] ParaBank application loaded successfully
+[2026-06-27T08:32:28.817Z] [INFO] Page title: ParaBank | Welcome | Online Banking
+============================================================
+[2026-06-27T08:32:28.831Z] Step: Register New Account
+============================================================
+[2026-06-27T08:32:28.833Z] [INFO] Generated unique username: parabank2549148833
+[2026-06-27T08:32:28.835Z] [INFO] Generated test credentials - Username: parabank2549148833, Password: Hr3VjrsSRhiA
+============================================================
+[2026-06-27T08:32:28.838Z] Starting Registration Process
+============================================================
+[2026-06-27T08:32:28.840Z] [INFO] Navigating to registration page
+[2026-06-27T08:32:28.842Z] [INFO] Navigating to: /parabank/register.htm
+============================================================
+[2026-06-27T08:32:28.868Z] Test Scenario End
+============================================================
+============================================================
+[2026-06-27T08:33:23.089Z] Test Scenario Start
+============================================================
+============================================================
+[2026-06-27T08:33:24.425Z] Step: User Launches Application
+============================================================
+[2026-06-27T08:33:24.427Z] [INFO] Opening ParaBank application
+[2026-06-27T08:33:26.886Z] [INFO] ParaBank application loaded successfully
+[2026-06-27T08:33:26.920Z] [INFO] Page title: ParaBank | Welcome | Online Banking
+============================================================
+[2026-06-27T08:33:26.930Z] Step: Register New Account
+============================================================
+[2026-06-27T08:33:26.932Z] [INFO] Generated unique username: parabank2549206932
+[2026-06-27T08:33:26.935Z] [INFO] Generated test credentials - Username: parabank2549206932, Password: &mqKfHCe#qS8
+============================================================
+[2026-06-27T08:33:26.937Z] Starting Registration Process
+============================================================
+[2026-06-27T08:33:26.938Z] [INFO] Navigating to registration page
+[2026-06-27T08:33:26.939Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:33:28.245Z] [INFO] Filling first name: Test
+[2026-06-27T08:33:28.248Z] [INFO] Filling input [input[id="customer.firstName"]] with text: Test
+[2026-06-27T08:33:28.405Z] [INFO] Filling last name: User
+[2026-06-27T08:33:28.407Z] [INFO] Filling input [input[id="customer.lastName"]] with text: User
+[2026-06-27T08:33:28.460Z] [INFO] Filling address: 123 Test Street
+[2026-06-27T08:33:28.463Z] [INFO] Filling input [input[id="customer.address.street"]] with text: 123 Test Street
+[2026-06-27T08:33:28.505Z] [INFO] Filling city: Test City
+[2026-06-27T08:33:28.507Z] [INFO] Filling input [input[id="customer.address.city"]] with text: Test City
+[2026-06-27T08:33:28.552Z] [INFO] Filling state: TC
+[2026-06-27T08:33:28.554Z] [INFO] Filling input [input[id="customer.address.state"]] with text: TC
+[2026-06-27T08:33:28.593Z] [INFO] Filling zip code: 12345
+[2026-06-27T08:33:28.597Z] [INFO] Filling input [input[id="customer.address.zipCode"]] with text: 12345
+[2026-06-27T08:33:28.639Z] [INFO] Filling phone number: 1234567890
+[2026-06-27T08:33:28.641Z] [INFO] Filling input [input[id="customer.phoneNumber"]] with text: 1234567890
+[2026-06-27T08:33:28.675Z] [INFO] Filling SSN: 123456789
+[2026-06-27T08:33:28.678Z] [INFO] Filling input [input[id="customer.ssn"]] with text: 123456789
+[2026-06-27T08:33:28.711Z] [INFO] Filling username: parabank2549206932
+[2026-06-27T08:33:28.716Z] [INFO] Filling input [input[id="customer.username"]] with text: parabank2549206932
+[2026-06-27T08:33:28.750Z] [INFO] Filling password
+[2026-06-27T08:33:28.752Z] [INFO] Filling input [input[id="customer.password"]] with text: &mqKfHCe#qS8
+[2026-06-27T08:33:28.780Z] [INFO] Filling confirm password
+[2026-06-27T08:33:28.782Z] [INFO] Filling input [input[id="repeatedPassword"]] with text: &mqKfHCe#qS8
+[2026-06-27T08:33:28.802Z] [INFO] All registration fields filled
+[2026-06-27T08:33:28.804Z] [INFO] Clicking register button
+[2026-06-27T08:33:28.805Z] [INFO] Clicking element: input[value="Register"]
+============================================================
+[2026-06-27T08:33:56.957Z] Test Scenario End
+============================================================
+============================================================
+[2026-06-27T08:34:30.262Z] Test Scenario Start
+============================================================
+============================================================
+[2026-06-27T08:34:32.153Z] Step: User Launches Application
+============================================================
+[2026-06-27T08:34:32.158Z] [INFO] Opening ParaBank application
+[2026-06-27T08:34:34.521Z] [INFO] ParaBank application loaded successfully
+[2026-06-27T08:34:34.562Z] [INFO] Page title: ParaBank | Welcome | Online Banking
+============================================================
+[2026-06-27T08:34:34.569Z] Step: Register New Account
+============================================================
+[2026-06-27T08:34:34.571Z] [INFO] Generated unique username: parabank2549274571
+[2026-06-27T08:34:34.572Z] [INFO] Generated test credentials - Username: parabank2549274571, Password: hHNtNCtAyrvU
+============================================================
+[2026-06-27T08:34:34.575Z] Starting Registration Process
+============================================================
+[2026-06-27T08:34:34.576Z] [INFO] Navigating to registration page
+[2026-06-27T08:34:34.579Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:34:35.355Z] [INFO] Filling first name: Test
+[2026-06-27T08:34:35.357Z] [INFO] Filling input [input[id="customer.firstName"]] with text: Test
+[2026-06-27T08:34:35.518Z] [INFO] Filling last name: User
+[2026-06-27T08:34:35.521Z] [INFO] Filling input [input[id="customer.lastName"]] with text: User
+[2026-06-27T08:34:35.574Z] [INFO] Filling address: 123 Test Street
+[2026-06-27T08:34:35.575Z] [INFO] Filling input [input[id="customer.address.street"]] with text: 123 Test Street
+[2026-06-27T08:34:35.620Z] [INFO] Filling city: Test City
+[2026-06-27T08:34:35.621Z] [INFO] Filling input [input[id="customer.address.city"]] with text: Test City
+[2026-06-27T08:34:35.666Z] [INFO] Filling state: TC
+[2026-06-27T08:34:35.667Z] [INFO] Filling input [input[id="customer.address.state"]] with text: TC
+[2026-06-27T08:34:35.698Z] [INFO] Filling zip code: 12345
+[2026-06-27T08:34:35.701Z] [INFO] Filling input [input[id="customer.address.zipCode"]] with text: 12345
+[2026-06-27T08:34:35.733Z] [INFO] Filling phone number: 1234567890
+[2026-06-27T08:34:35.735Z] [INFO] Filling input [input[id="customer.phoneNumber"]] with text: 1234567890
+[2026-06-27T08:34:35.768Z] [INFO] Filling SSN: 123456789
+[2026-06-27T08:34:35.770Z] [INFO] Filling input [input[id="customer.ssn"]] with text: 123456789
+[2026-06-27T08:34:35.803Z] [INFO] Filling username: parabank2549274571
+[2026-06-27T08:34:35.806Z] [INFO] Filling input [input[id="customer.username"]] with text: parabank2549274571
+[2026-06-27T08:34:35.845Z] [INFO] Filling password
+[2026-06-27T08:34:35.850Z] [INFO] Filling input [input[id="customer.password"]] with text: hHNtNCtAyrvU
+[2026-06-27T08:34:35.888Z] [INFO] Filling confirm password
+[2026-06-27T08:34:35.889Z] [INFO] Filling input [input[id="repeatedPassword"]] with text: hHNtNCtAyrvU
+[2026-06-27T08:34:35.908Z] [INFO] All registration fields filled
+[2026-06-27T08:34:35.909Z] [INFO] Clicking register button
+[2026-06-27T08:34:35.911Z] [INFO] Clicking element: input[value="Register"]
+============================================================
+[2026-06-27T08:34:39.114Z] Registration Complete
+============================================================
+[2026-06-27T08:34:39.116Z] [INFO] Verifying registration success message
+[2026-06-27T08:34:39.181Z] [INFO] Registration success message found
+[2026-06-27T08:34:39.184Z] [INFO] Registration verification passed
+============================================================
+[2026-06-27T08:34:39.198Z] Step: Login with New Account
+============================================================
+============================================================
+[2026-06-27T08:34:39.203Z] Starting Login Process
+============================================================
+[2026-06-27T08:34:39.205Z] [INFO] Logging in with username: parabank2549274571
+[2026-06-27T08:34:39.208Z] [INFO] Navigating to login page
+[2026-06-27T08:34:39.210Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/index.htm
+[2026-06-27T08:34:39.620Z] [INFO] Filling username: parabank2549274571
+[2026-06-27T08:34:39.622Z] [INFO] Filling input [input[name="username"]] with text: parabank2549274571
+============================================================
+[2026-06-27T08:35:09.239Z] Test Scenario End
+============================================================
+============================================================
+[2026-06-27T08:36:07.377Z] Test Scenario Start
+============================================================
+============================================================
+[2026-06-27T08:36:09.053Z] Step: User Launches Application
+============================================================
+[2026-06-27T08:36:09.056Z] [INFO] Opening ParaBank application
+[2026-06-27T08:36:12.199Z] [INFO] ParaBank application loaded successfully
+[2026-06-27T08:36:12.276Z] [INFO] Page title: ParaBank | Welcome | Online Banking
+============================================================
+[2026-06-27T08:36:12.282Z] Step: Register New Account
+============================================================
+[2026-06-27T08:36:12.283Z] [INFO] Generated unique username: parabank2549372283
+[2026-06-27T08:36:12.287Z] [INFO] Generated test credentials - Username: parabank2549372283, Password: dPxHLWtLYVFO
+============================================================
+[2026-06-27T08:36:12.292Z] Starting Registration Process
+============================================================
+[2026-06-27T08:36:12.293Z] [INFO] Navigating to registration page
+[2026-06-27T08:36:12.295Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:36:12.878Z] [INFO] Filling first name: Test
+[2026-06-27T08:36:12.882Z] [INFO] Filling input [input[id="customer.firstName"]] with text: Test
+[2026-06-27T08:36:13.009Z] [INFO] Filling last name: User
+[2026-06-27T08:36:13.011Z] [INFO] Filling input [input[id="customer.lastName"]] with text: User
+[2026-06-27T08:36:13.061Z] [INFO] Filling address: 123 Test Street
+[2026-06-27T08:36:13.064Z] [INFO] Filling input [input[id="customer.address.street"]] with text: 123 Test Street
+[2026-06-27T08:36:13.113Z] [INFO] Filling city: Test City
+[2026-06-27T08:36:13.122Z] [INFO] Filling input [input[id="customer.address.city"]] with text: Test City
+[2026-06-27T08:36:13.169Z] [INFO] Filling state: TC
+[2026-06-27T08:36:13.172Z] [INFO] Filling input [input[id="customer.address.state"]] with text: TC
+[2026-06-27T08:36:13.203Z] [INFO] Filling zip code: 12345
+[2026-06-27T08:36:13.207Z] [INFO] Filling input [input[id="customer.address.zipCode"]] with text: 12345
+[2026-06-27T08:36:13.244Z] [INFO] Filling phone number: 1234567890
+[2026-06-27T08:36:13.246Z] [INFO] Filling input [input[id="customer.phoneNumber"]] with text: 1234567890
+[2026-06-27T08:36:13.278Z] [INFO] Filling SSN: 123456789
+[2026-06-27T08:36:13.279Z] [INFO] Filling input [input[id="customer.ssn"]] with text: 123456789
+[2026-06-27T08:36:13.311Z] [INFO] Filling username: parabank2549372283
+[2026-06-27T08:36:13.314Z] [INFO] Filling input [input[id="customer.username"]] with text: parabank2549372283
+[2026-06-27T08:36:13.349Z] [INFO] Filling password
+[2026-06-27T08:36:13.351Z] [INFO] Filling input [input[id="customer.password"]] with text: dPxHLWtLYVFO
+[2026-06-27T08:36:13.383Z] [INFO] Filling confirm password
+[2026-06-27T08:36:13.385Z] [INFO] Filling input [input[id="repeatedPassword"]] with text: dPxHLWtLYVFO
+[2026-06-27T08:36:13.410Z] [INFO] All registration fields filled
+[2026-06-27T08:36:13.412Z] [INFO] Clicking register button
+[2026-06-27T08:36:13.413Z] [INFO] Clicking element: input[value="Register"]
+============================================================
+[2026-06-27T08:36:16.621Z] Registration Complete
+============================================================
+[2026-06-27T08:36:16.623Z] [INFO] Verifying registration success message
+[2026-06-27T08:36:16.727Z] [INFO] Registration success message found
+[2026-06-27T08:36:16.732Z] [INFO] Registration verification passed
+[2026-06-27T08:36:16.735Z] [INFO] User is automatically logged in after successful registration
+============================================================
+[2026-06-27T08:36:16.749Z] Step: Navigate to Accounts Overview
+============================================================
+[2026-06-27T08:36:16.752Z] [INFO] Navigating to Accounts Overview
+[2026-06-27T08:36:16.755Z] [INFO] Clicking element: a[href="overview.htm"]
+[2026-06-27T08:36:18.285Z] [INFO] Navigated to Accounts Overview
+============================================================
+[2026-06-27T08:36:18.301Z] Step: Verify Accounts Overview
+============================================================
+[2026-06-27T08:36:18.306Z] [INFO] Verifying Accounts Overview page
+[2026-06-27T08:36:18.434Z] [INFO] Accounts Overview page found
+[2026-06-27T08:36:18.438Z] [INFO] Accounts Overview page verified
+============================================================
+[2026-06-27T08:36:18.452Z] Step: Verify Logout Link
+============================================================
+[2026-06-27T08:36:18.473Z] [INFO] Element [a[href*="logout"]] visibility: true
+[2026-06-27T08:36:18.477Z] [INFO] Logout link verified as visible
+============================================================
+[2026-06-27T08:36:18.485Z] Step: Retrieve and Log Account Balance
+============================================================
+[2026-06-27T08:36:18.487Z] [INFO] Retrieving account balance from table
+[2026-06-27T08:36:18.501Z] [INFO] Retrieved text from [#accountTable tbody tr:first-child td:nth-child(2)]: $515.50
+============================================================
+[2026-06-27T08:36:18.503Z] Account Balance Retrieved
+============================================================
+[2026-06-27T08:36:18.504Z] [INFO] Account Balance: $515.50
+[2026-06-27T08:36:18.507Z] [INFO] Retrieving total balance from table
+[2026-06-27T08:36:18.517Z] [INFO] Retrieved text from [#accountTable tbody tr:last-child td:nth-child(2)]: $515.50
+============================================================
+[2026-06-27T08:36:18.519Z] Total Balance Retrieved
+============================================================
+[2026-06-27T08:36:18.520Z] [INFO] Total Balance: $515.50
+============================================================
+[2026-06-27T08:36:18.523Z] ACCOUNT BALANCE INFORMATION
+============================================================
+[2026-06-27T08:36:18.525Z] [INFO] Account balance displayed and logged successfully
+============================================================
+[2026-06-27T08:36:18.528Z] Test Scenario End
+============================================================
+============================================================
+[2026-06-27T08:37:01.491Z] Test: Registration Validation
+============================================================
+[2026-06-27T08:37:01.494Z] [INFO] Navigating to registration page
+============================================================
+[2026-06-27T08:37:01.490Z] Test: User Registration and Login
+============================================================
+[2026-06-27T08:37:01.503Z] [INFO] Generated unique username: test2549421503
+[2026-06-27T08:37:01.504Z] [INFO] Test Username: test2549421503
+[2026-06-27T08:37:01.506Z] [INFO] Test Password: sFv$kJTk5%ob
+============================================================
+[2026-06-27T08:37:01.508Z] Step 1: Register New User
+============================================================
+============================================================
+[2026-06-27T08:37:01.509Z] Starting Registration Process
+============================================================
+[2026-06-27T08:37:01.511Z] [INFO] Navigating to registration page
+[2026-06-27T08:37:01.513Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:37:01.552Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:37:04.020Z] [INFO] Filling first name: Test
+[2026-06-27T08:37:04.022Z] [INFO] Filling input [input[id="customer.firstName"]] with text: Test
+[2026-06-27T08:37:04.177Z] [INFO] ✓ Registration page loaded
+[2026-06-27T08:37:04.179Z] [INFO] Current URL: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:37:04.205Z] [INFO] ✓ URL contains 'register': https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:37:04.441Z] [INFO] Filling last name: User
+[2026-06-27T08:37:04.444Z] [INFO] Filling input [input[id="customer.lastName"]] with text: User
+[2026-06-27T08:37:04.567Z] [INFO] Filling address: 123 Test Street
+[2026-06-27T08:37:04.569Z] [INFO] Filling input [input[id="customer.address.street"]] with text: 123 Test Street
+[2026-06-27T08:37:04.621Z] [INFO] Filling city: Test City
+[2026-06-27T08:37:04.622Z] [INFO] Filling input [input[id="customer.address.city"]] with text: Test City
+[2026-06-27T08:37:04.672Z] [INFO] Filling state: TC
+[2026-06-27T08:37:04.680Z] [INFO] Filling input [input[id="customer.address.state"]] with text: TC
+[2026-06-27T08:37:04.714Z] [INFO] Filling zip code: 12345
+[2026-06-27T08:37:04.729Z] [INFO] Filling input [input[id="customer.address.zipCode"]] with text: 12345
+[2026-06-27T08:37:04.840Z] [INFO] Filling phone number: 1234567890
+[2026-06-27T08:37:04.842Z] [INFO] Filling input [input[id="customer.phoneNumber"]] with text: 1234567890
+[2026-06-27T08:37:05.014Z] [INFO] Filling SSN: 123456789
+[2026-06-27T08:37:05.016Z] [INFO] Filling input [input[id="customer.ssn"]] with text: 123456789
+[2026-06-27T08:37:05.095Z] [INFO] Filling username: test2549421503
+[2026-06-27T08:37:05.099Z] [INFO] Filling input [input[id="customer.username"]] with text: test2549421503
+[2026-06-27T08:37:05.132Z] [INFO] Filling password
+[2026-06-27T08:37:05.148Z] [INFO] Filling input [input[id="customer.password"]] with text: sFv$kJTk5%ob
+[2026-06-27T08:37:05.183Z] [INFO] Filling confirm password
+[2026-06-27T08:37:05.189Z] [INFO] Filling input [input[id="repeatedPassword"]] with text: sFv$kJTk5%ob
+[2026-06-27T08:37:05.227Z] [INFO] All registration fields filled
+[2026-06-27T08:37:05.229Z] [INFO] Clicking register button
+[2026-06-27T08:37:05.231Z] [INFO] Clicking element: input[value="Register"]
+============================================================
+[2026-06-27T08:37:08.622Z] Registration Complete
+============================================================
+[2026-06-27T08:37:08.624Z] [INFO] Verifying registration success message
+[2026-06-27T08:37:08.694Z] [INFO] Registration success message found
+[2026-06-27T08:37:08.705Z] [INFO] ✓ Registration successful
+============================================================
+[2026-06-27T08:37:08.707Z] Step 2: Login with New Account
+============================================================
+============================================================
+[2026-06-27T08:37:08.710Z] Starting Login Process
+============================================================
+[2026-06-27T08:37:08.711Z] [INFO] Logging in with username: test2549421503
+[2026-06-27T08:37:08.714Z] [INFO] Navigating to login page
+[2026-06-27T08:37:08.717Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/index.htm
+[2026-06-27T08:37:09.306Z] [INFO] Filling username: test2549421503
+[2026-06-27T08:37:09.316Z] [INFO] Filling input [input[name="username"]] with text: test2549421503
+============================================================
+[2026-06-27T08:48:26.057Z] Test: User Registration and Login
+============================================================
+[2026-06-27T08:48:26.060Z] [INFO] Generated unique username: test2550106060
+[2026-06-27T08:48:26.061Z] [INFO] Test Username: test2550106060
+[2026-06-27T08:48:26.065Z] [INFO] Test Password: bHHn7W49aH*S
+============================================================
+[2026-06-27T08:48:26.070Z] Step 1: Register New User
+============================================================
+============================================================
+[2026-06-27T08:48:26.073Z] Starting Registration Process
+============================================================
+[2026-06-27T08:48:26.075Z] [INFO] Navigating to registration page
+[2026-06-27T08:48:26.077Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/register.htm
+============================================================
+[2026-06-27T08:48:26.106Z] Test: Registration Validation
+============================================================
+[2026-06-27T08:48:26.108Z] [INFO] Navigating to registration page
+[2026-06-27T08:48:26.109Z] [INFO] Navigating to: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:48:36.778Z] [INFO] Filling first name: Test
+[2026-06-27T08:48:36.780Z] [INFO] Filling input [input[id="customer.firstName"]] with text: Test
+[2026-06-27T08:48:36.996Z] [INFO] Filling last name: User
+[2026-06-27T08:48:37.000Z] [INFO] Filling input [input[id="customer.lastName"]] with text: User
+[2026-06-27T08:48:37.043Z] [INFO] Filling address: 123 Test Street
+[2026-06-27T08:48:37.045Z] [INFO] Filling input [input[id="customer.address.street"]] with text: 123 Test Street
+[2026-06-27T08:48:37.087Z] [INFO] Filling city: Test City
+[2026-06-27T08:48:37.089Z] [INFO] Filling input [input[id="customer.address.city"]] with text: Test City
+[2026-06-27T08:48:37.133Z] [INFO] Filling state: TC
+[2026-06-27T08:48:37.134Z] [INFO] Filling input [input[id="customer.address.state"]] with text: TC
+[2026-06-27T08:48:37.165Z] [INFO] ✓ Registration page loaded
+[2026-06-27T08:48:37.168Z] [INFO] Current URL: https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:48:37.195Z] [INFO] ✓ URL contains 'register': https://parabank.parasoft.com/parabank/register.htm
+[2026-06-27T08:48:37.194Z] [INFO] Filling zip code: 12345
+[2026-06-27T08:48:37.196Z] [INFO] Filling input [input[id="customer.address.zipCode"]] with text: 12345
+[2026-06-27T08:48:37.282Z] [INFO] Filling phone number: 1234567890
+[2026-06-27T08:48:37.284Z] [INFO] Filling input [input[id="customer.phoneNumber"]] with text: 1234567890
+[2026-06-27T08:48:37.342Z] [INFO] Filling SSN: 123456789
+[2026-06-27T08:48:37.344Z] [INFO] Filling input [input[id="customer.ssn"]] with text: 123456789
+[2026-06-27T08:48:37.445Z] [INFO] Filling username: test2550106060
+[2026-06-27T08:48:37.446Z] [INFO] Filling input [input[id="customer.username"]] with text: test2550106060
+[2026-06-27T08:48:37.478Z] [INFO] Filling password
+[2026-06-27T08:48:37.480Z] [INFO] Filling input [input[id="customer.password"]] with text: bHHn7W49aH*S
+[2026-06-27T08:48:37.534Z] [INFO] Filling confirm password
+[2026-06-27T08:48:37.537Z] [INFO] Filling input [input[id="repeatedPassword"]] with text: bHHn7W49aH*S
+[2026-06-27T08:48:37.616Z] [INFO] All registration fields filled
+[2026-06-27T08:48:37.618Z] [INFO] Clicking register button
+[2026-06-27T08:48:37.620Z] [INFO] Clicking element: input[value="Register"]
+============================================================
+[2026-06-27T08:48:41.355Z] Registration Complete
+============================================================
+[2026-06-27T08:48:41.357Z] [INFO] Verifying registration success message
+[2026-06-27T08:48:41.441Z] [INFO] Registration success message found
+[2026-06-27T08:48:41.456Z] [INFO] ✓ Registration successful
+[2026-06-27T08:48:41.458Z] [INFO] ✓ User is automatically logged in after registration
+============================================================
+[2026-06-27T08:48:41.461Z] Step 2: Navigate to Accounts Overview
+============================================================
+[2026-06-27T08:48:41.462Z] [INFO] Navigating to Accounts Overview
+[2026-06-27T08:48:41.464Z] [INFO] Clicking element: a[href="overview.htm"]
+[2026-06-27T08:48:43.202Z] [INFO] Verifying Accounts Overview page
+[2026-06-27T08:48:43.286Z] [INFO] Accounts Overview page found
+[2026-06-27T08:48:43.291Z] [INFO] ✓ Accounts Overview page displayed
+[2026-06-27T08:48:43.312Z] [INFO] Element [a[href*="logout"]] visibility: true
+[2026-06-27T08:48:43.317Z] [INFO] ✓ Logout link is visible
+============================================================
+[2026-06-27T08:48:43.318Z] Step 3: Retrieve Account Balance
+============================================================
+[2026-06-27T08:48:43.319Z] [INFO] Retrieving account balance from table
+[2026-06-27T08:48:43.335Z] [INFO] Retrieved text from [#accountTable tbody tr:first-child td:nth-child(2)]: $515.50
+============================================================
+[2026-06-27T08:48:43.337Z] Account Balance Retrieved
+============================================================
+[2026-06-27T08:48:43.338Z] [INFO] Account Balance: $515.50
+[2026-06-27T08:48:43.341Z] [INFO] Retrieving total balance from table
+[2026-06-27T08:48:43.351Z] [INFO] Retrieved text from [#accountTable tbody tr:last-child td:nth-child(2)]: $515.50
+============================================================
+[2026-06-27T08:48:43.353Z] Total Balance Retrieved
+============================================================
+[2026-06-27T08:48:43.354Z] [INFO] Total Balance: $515.50
+============================================================
+[2026-06-27T08:48:43.357Z] ACCOUNT BALANCE INFORMATION
+============================================================
+============================================================
+[2026-06-27T08:48:43.358Z] Test Completed Successfully
+============================================================
+[2026-06-27T08:48:43.359Z] [INFO] All assertions passed ✓
