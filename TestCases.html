@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ParaBank Automation Test Cases</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            margin: 0;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th {
+            background-color: #34495e;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+            border: 1px solid #ddd;
+        }
+        td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #f0f0f0;
+        }
+        .positive {
+            background-color: #d4edda;
+        }
+        .negative {
+            background-color: #f8d7da;
+        }
+        .automated {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .not-automated {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .high {
+            background-color: #ffe6e6;
+            font-weight: bold;
+        }
+        .summary {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ParaBank Automation Framework - Test Cases</h1>
+        <p>Enterprise-Grade Test Automation using Playwright + BDD + POM</p>
+        <p><strong>Document Version:</strong> 1.0 | <strong>Created:</strong> January 2024 | <strong>Status:</strong> Production Ready</p>
+    </div>
+
+    <div class="summary">
+        <h2>Test Summary</h2>
+        <p><strong>Total Test Cases:</strong> 12</p>
+        <p><strong>Automated Scenarios:</strong> 3 (Main Happy Path)</p>
+        <p><strong>Documented Negative Scenarios:</strong> 9 (Not Automated - for future enhancement)</p>
+        <p><strong>High Priority Tests:</strong> 5 (Automated)</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>TC ID</th>
+                <th>Scenario</th>
+                <th>Type</th>
+                <th>Expected Result</th>
+                <th>Status</th>
+                <th>Preconditions</th>
+                <th>Automated</th>
+                <th>Priority</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="positive">
+                <td><strong>TC_001</strong></td>
+                <td>Valid user registration with all required fields</td>
+                <td><span class="automated">Positive</span></td>
+                <td>Account created successfully, Registration success message displayed</td>
+                <td>Ready</td>
+                <td>ParaBank application accessible, Unique username available</td>
+                <td><span class="automated">✓ Yes</span></td>
+                <td><span class="high">High</span></td>
+            </tr>
+            <tr class="positive">
+                <td><strong>TC_002</strong></td>
+                <td>Login with newly created account</td>
+                <td><span class="automated">Positive</span></td>
+                <td>User logged in successfully, Accounts Overview page displayed</td>
+                <td>Ready</td>
+                <td>User account created, Credentials correct</td>
+                <td><span class="automated">✓ Yes</span></td>
+                <td><span class="high">High</span></td>
+            </tr>
+            <tr class="positive">
+                <td><strong>TC_003</strong></td>
+                <td>Verify account balance is displayed after login</td>
+                <td><span class="automated">Positive</span></td>
+                <td>Account balance displayed on Accounts Overview page, Balance logged to console</td>
+                <td>Ready</td>
+                <td>User successfully logged in</td>
+                <td><span class="automated">✓ Yes</span></td>
+                <td><span class="high">High</span></td>
+            </tr>
+            <tr>
+                <td><strong>TC_004</strong></td>
+                <td>Logout functionality</td>
+                <td>Positive</td>
+                <td>User logged out successfully, Redirected to home page</td>
+                <td>Ready</td>
+                <td>User logged in to application</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>High</td>
+            </tr>
+            <tr class="negative">
+                <td><strong>TC_005</strong></td>
+                <td>Register with empty username field</td>
+                <td>Negative</td>
+                <td>Validation error message displayed - Username required</td>
+                <td>Ready</td>
+                <td>ParaBank application accessible</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>Medium</td>
+            </tr>
+            <tr class="negative">
+                <td><strong>TC_006</strong></td>
+                <td>Register with empty password field</td>
+                <td>Negative</td>
+                <td>Validation error message displayed - Password required</td>
+                <td>Ready</td>
+                <td>ParaBank application accessible</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>Medium</td>
+            </tr>
+            <tr class="negative">
+                <td><strong>TC_007</strong></td>
+                <td>Register with mismatched password confirmation</td>
+                <td>Negative</td>
+                <td>Validation error message displayed - Passwords do not match</td>
+                <td>Ready</td>
+                <td>ParaBank application accessible</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>Medium</td>
+            </tr>
+            <tr class="negative">
+                <td><strong>TC_008</strong></td>
+                <td>Register with duplicate username</td>
+                <td>Negative</td>
+                <td>Error message displayed - Username already exists</td>
+                <td>Ready</td>
+                <td>ParaBank application accessible - Duplicate user exists</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>Medium</td>
+            </tr>
+            <tr class="negative">
+                <td><strong>TC_009</strong></td>
+                <td>Login with invalid credentials</td>
+                <td>Negative</td>
+                <td>Login fails - Error message displayed - Invalid username/password</td>
+                <td>Ready</td>
+                <td>ParaBank application accessible</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>Medium</td>
+            </tr>
+            <tr class="negative">
+                <td><strong>TC_010</strong></td>
+                <td>Register with incomplete address information</td>
+                <td>Negative</td>
+                <td>Validation error message - Address information required</td>
+                <td>Ready</td>
+                <td>ParaBank application accessible</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>Medium</td>
+            </tr>
+            <tr>
+                <td><strong>TC_011</strong></td>
+                <td>Verify user welcome message displays correct username</td>
+                <td>Positive</td>
+                <td>Welcome message displays registered username</td>
+                <td>Ready</td>
+                <td>User successfully logged in</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>Medium</td>
+            </tr>
+            <tr class="negative">
+                <td><strong>TC_012</strong></td>
+                <td>Verify multiple registrations with same user details fail</td>
+                <td>Negative</td>
+                <td>Error message - User already exists</td>
+                <td>Ready</td>
+                <td>First registration completed successfully</td>
+                <td><span class="not-automated">✗ No</span></td>
+                <td>Low</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="summary" style="margin-top: 20px;">
+        <h2>Automation Strategy</h2>
+        <h3>Automated Scenario (Happy Path)</h3>
+        <p><strong>TC_001 → TC_002 → TC_003</strong></p>
+        <pre>
+Feature: User Registration and Login with Account Balance Verification
+
+Scenario: Register a new user and login to view account balance
+  Given user launches the ParaBank application
+  When user registers a new account with valid details
+  And user logs in with the newly created account
+  Then user should see Accounts Overview page
+  And logout link should be visible
+  And account balance should be displayed and logged
+        </pre>
+
+        <h3>Key Implementation Details</h3>
+        <ul>
+            <li><strong>Dynamic Test Data:</strong> Username generated with timestamp (e.g., parabank1719876543)</li>
+            <li><strong>Unique Per Run:</strong> Each test execution uses unique credentials</li>
+            <li><strong>Console Logging:</strong> Account balance is printed to console prominently</li>
+            <li><strong>Screenshot Capture:</strong> Screenshots taken on test completion</li>
+            <li><strong>HTML Reports:</strong> Detailed reports generated in reports/ directory</li>
+        </ul>
+
+        <h3>Negative Scenarios (Documented for Future Automation)</h3>
+        <p>The following negative scenarios are documented but not yet automated. They can be automated in Phase 2:</p>
+        <ul>
+            <li>TC_005 - TC_010: Field validation tests</li>
+            <li>TC_008: Duplicate username handling</li>
+            <li>TC_009: Invalid login credentials</li>
+            <li>TC_012: Repeated registration attempts</li>
+        </ul>
+
+        <h3>Execution</h3>
+        <pre>
+# Run BDD tests
+npx cucumber-js
+
+# Run with specific feature
+npx cucumber-js features/userRegistrationAndLogin.feature
+
+# View reports
+open playwright-report/index.html
+open reports/cucumber-report.html
+        </pre>
+    </div>
+
+    <footer style="text-align: center; margin-top: 30px; color: #7f8c8d; padding-top: 20px; border-top: 1px solid #ddd;">
+        <p>ParaBank Automation Framework v1.0 | SDET Team | © 2024</p>
+    </footer>
+</body>
+</html>
