@@ -1,0 +1,13 @@
+TC_ID,Scenario,Test_Type,Expected_Result,Status,Preconditions,Automated,Priority
+TC_001,Valid user registration with all required fields,Positive,"Account created successfully, Registration success message displayed",Ready,"ParaBank application accessible, Unique username available",Yes,High
+TC_002,Login with newly created account,Positive,"User logged in successfully, Accounts Overview page displayed",Ready,"User account created, Credentials correct",Yes,High
+TC_003,Verify account balance is displayed after login,Positive,"Account balance displayed on Accounts Overview page",Ready,"User successfully logged in",Yes,High
+TC_004,Logout functionality,Positive,"User logged out successfully, Redirected to home page",Ready,"User logged in to application",No,High
+TC_005,Register with empty username field,Negative,Validation error message displayed - Username required,Ready,ParaBank application accessible,No,Medium
+TC_006,Register with empty password field,Negative,Validation error message displayed - Password required,Ready,ParaBank application accessible,No,Medium
+TC_007,Register with mismatched password confirmation,Negative,Validation error message displayed - Passwords do not match,Ready,ParaBank application accessible,No,Medium
+TC_008,Register with duplicate username,Negative,Error message displayed - Username already exists,Ready,ParaBank application accessible - Duplicate user exists in system,No,Medium
+TC_009,Login with invalid credentials,Negative,Login fails - Error message displayed - Invalid username/password,Ready,ParaBank application accessible,No,Medium
+TC_010,Register with incomplete address information,Negative,Validation error message - Address information required,Ready,ParaBank application accessible,No,Medium
+TC_011,Verify user welcome message displays correct username,Positive,Welcome message displays registered username,Ready,User successfully logged in,No,Medium
+TC_012,Verify multiple registrations with same user details fail,Negative,Error message - User already exists,Ready,First registration completed successfully,No,Low

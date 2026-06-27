@@ -1,0 +1,118 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-registration-and-login-with-account-balance-verification;register-a-new-user-and-login-to-view-account-balance",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Register a new user and login to view account balance",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1648322900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user launches the ParaBank application",
+            "match": {
+              "location": "step-definitions\\steps.ts:57"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3258175900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user registers a new account with valid details",
+            "match": {
+              "location": "step-definitions\\steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4461235500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user navigates to view account balance",
+            "match": {
+              "location": "step-definitions\\steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1549366799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "user should see Accounts Overview page",
+            "match": {
+              "location": "step-definitions\\steps.ts:131"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 149917400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "logout link should be visible",
+            "match": {
+              "location": "step-definitions\\steps.ts:143"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36514400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "account balance should be displayed and logged",
+            "match": {
+              "location": "step-definitions\\steps.ts:155"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45197400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 582744599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-registration-and-login-with-account-balance-verification",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Registration and Login with Account Balance Verification",
+    "tags": [],
+    "uri": "features\\userRegistrationAndLogin.feature"
+  }
+]
